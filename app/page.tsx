@@ -33,7 +33,7 @@ export default function Page() {
   return (
     <>
       {/* Leaves overlay — toggle with S key */}
-      
+
       <AnnouncementBar />
       <MegaNav />
       <main className="page-rail">
@@ -42,7 +42,6 @@ export default function Page() {
         <FeatureCards />
         <ValueProp />
         <ScrollStory />
-        <HowItWorks />
         <StatsCounter />
         <ComparisonTable />
         <Testimonials />
