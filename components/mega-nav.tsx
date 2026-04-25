@@ -7,7 +7,7 @@ import {
   MessageSquare, Megaphone, Code2, Menu, X, Users, Home,
   UserCheck, Building, Cloud, Layers, Plane, GitBranch,
   PhoneForwarded, Mic, Shuffle, Brain, Shield, Heart,
-  DollarSign, ShoppingBag, Package, Landmark, LayoutGrid,
+  ShoppingBag, Package, Landmark, LayoutGrid,
   Info, Newspaper, BookOpen, LifeBuoy, FileText, Video,
   Lightbulb, Award,
 } from "lucide-react"
@@ -51,7 +51,6 @@ const solutionsByIndustry = [
   { title: "Healthcare", Icon: Heart, href: "/solutions/healthcare" },
   { title: "Finance", Icon: Landmark, href: "/solutions/finance" },
   { title: "Retail", Icon: ShoppingBag, href: "/solutions/retail" },
-  { title: "SaaS", Icon: DollarSign, href: "/solutions/saas" },
   { title: "Logistics", Icon: Package, href: "/solutions/logistics" },
   { title: "Real Estate", Icon: Home, href: "/solutions/real-estate" },
 ]
