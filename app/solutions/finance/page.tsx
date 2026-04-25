@@ -1,12 +1,8 @@
-import { Metadata } from "next"
+"use client"
+
 import { PageLayout } from "@/components/page-layout"
 import { Breadcrumb, PageHero, SectionHeading, ValueCard, FaqSection, NextStepBand, RelatedCards } from "@/components/page-parts"
 import { Shield, Landmark, Phone, MessageSquare, BarChart2, Lock } from "lucide-react"
-
-export const metadata: Metadata = {
-  title: "Finance Communications · Twiching",
-  description: "Secure, compliant voice and SMS for banks, insurance firms, wealth managers, and fintech companies.",
-}
 
 const VALUES = [
   { icon: Lock, title: "Regulatory-Grade Security", body: "STIR/SHAKEN verified numbers, 2FA, SOC 2 audits on Enterprise. Built to satisfy compliance review at banks and insurers." },

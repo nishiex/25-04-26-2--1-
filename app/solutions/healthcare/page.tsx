@@ -1,12 +1,9 @@
-import { Metadata } from "next"
+"use client"
+
 import { PageLayout } from "@/components/page-layout"
 import { Breadcrumb, PageHero, SectionHeading, ValueCard, FaqSection, NextStepBand, RelatedCards } from "@/components/page-parts"
 import { Heart, Shield, Phone, MessageSquare, Clock, Users } from "lucide-react"
 
-export const metadata: Metadata = {
-  title: "Healthcare Communications · Twiching",
-  description: "HIPAA-compliant voice, SMS, and virtual numbers for healthcare practices, clinics, and telehealth providers.",
-}
 
 const VALUES = [
   { icon: Shield, title: "HIPAA-Compliant", body: "End-to-end encrypted calls and messages. Business Associate Agreements (BAA) available on Professional and Enterprise plans." },

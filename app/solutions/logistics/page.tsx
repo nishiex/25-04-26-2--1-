@@ -1,12 +1,9 @@
-import { Metadata } from "next"
+"use client"
+
 import { PageLayout } from "@/components/page-layout"
 import { Breadcrumb, PageHero, SectionHeading, ValueCard, FaqSection, NextStepBand, RelatedCards } from "@/components/page-parts"
 import { Package, MessageSquare, Phone, MapPin, Clock, Users } from "lucide-react"
 
-export const metadata: Metadata = {
-  title: "Logistics Communications · Twiching",
-  description: "Driver dispatch lines, delivery SMS notifications, and fleet communications for logistics and supply chain teams.",
-}
 
 const VALUES = [
   { icon: Package, title: "Driver Dispatch Lines", body: "Dedicated numbers for dispatch operations. Drivers call a single line; intelligent routing connects them to the available dispatcher instantly." },

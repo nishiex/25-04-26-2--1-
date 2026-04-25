@@ -1,12 +1,9 @@
-import { Metadata } from "next"
+"use client"
+
 import { PageLayout } from "@/components/page-layout"
 import { Breadcrumb, PageHero, SectionHeading, ValueCard, FaqSection, NextStepBand, RelatedCards } from "@/components/page-parts"
 import { Users, Phone, BarChart2, MessageSquare, Zap, Target } from "lucide-react"
 
-export const metadata: Metadata = {
-  title: "Sales Team Communications · Twiching",
-  description: "Power dialers, local presence, CRM integration, and call coaching for inside and field sales teams.",
-}
 
 const VALUES = [
   { icon: Phone, title: "Local Presence Dialing", body: "Outbound calls show a local area code number matching the prospect's region. Answer rates increase by up to 4× compared to toll-free or out-of-state numbers." },

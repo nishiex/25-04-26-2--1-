@@ -1,12 +1,9 @@
-import { Metadata } from "next"
+"use client"
+
 import { PageLayout } from "@/components/page-layout"
 import { Breadcrumb, PageHero, SectionHeading, ValueCard, FaqSection, NextStepBand, RelatedCards } from "@/components/page-parts"
 import { Home, Phone, MessageSquare, MapPin, UserCheck, PhoneCall } from "lucide-react"
 
-export const metadata: Metadata = {
-  title: "Real Estate Communications · Twiching",
-  description: "Virtual numbers, SMS lead capture, and call routing for real estate agents, teams, and brokerages.",
-}
 
 const VALUES = [
   { icon: Home, title: "Agent Virtual Numbers", body: "Every agent gets a dedicated local number for listings, marketing materials, and client calls — without using their personal mobile." },

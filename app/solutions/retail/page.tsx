@@ -1,12 +1,9 @@
-import { Metadata } from "next"
+"use client"
+
 import { PageLayout } from "@/components/page-layout"
 import { Breadcrumb, PageHero, SectionHeading, ValueCard, FaqSection, NextStepBand, RelatedCards } from "@/components/page-parts"
 import { ShoppingBag, MessageSquare, Phone, BarChart2, Megaphone, Globe } from "lucide-react"
 
-export const metadata: Metadata = {
-  title: "Retail Communications · Twiching",
-  description: "Virtual numbers, SMS campaigns, and customer support lines for retail brands and e-commerce stores.",
-}
 
 const VALUES = [
   { icon: ShoppingBag, title: "Store & Brand Numbers", body: "Provision local numbers for every store location. Customers call a familiar area code; calls route to the right store automatically." },
